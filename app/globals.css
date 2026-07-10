@@ -246,10 +246,10 @@ input:focus-visible {
 .lead-story h1 {
   max-width: 930px;
   margin: 0;
-  font-size: clamp(39px, 5.4vw, 82px);
+  font-size: clamp(36px, 4.8vw, 72px);
   font-weight: 900;
-  letter-spacing: -0.065em;
-  line-height: 0.98;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
 }
 
 .lead-summary {
@@ -522,9 +522,9 @@ input:focus-visible {
 
 .news-card h3 {
   margin: 30px 0 16px;
-  font-size: clamp(20px, 2vw, 29px);
-  letter-spacing: -0.04em;
-  line-height: 1.14;
+  font-size: clamp(19px, 1.8vw, 27px);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .news-card > p {
@@ -1101,7 +1101,9 @@ input:focus-visible {
   }
 
   .lead-story h1 {
-    font-size: clamp(39px, 12vw, 58px);
+    font-size: clamp(36px, 10.5vw, 52px);
+    letter-spacing: -0.015em;
+    line-height: 1.1;
   }
 
   .executive-callout {
